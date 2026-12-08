@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  color: #17233d;
+  background: #f2f5fa;
+  font: 100%/1.55 system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  padding: 1rem max(1rem, calc((100vw - 68rem) / 2));
+  background: #17233d;
+  color: #fff;
+  font-weight: 700;
+}
+
+.site-header a { color: #e2eafe; }
+main { width: min(100% - 2rem, 68rem); margin: 2.5rem auto; }
+h1, h2, h3 { margin: 0; line-height: 1.23; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+h2 { font-size: 1.15rem; }
+h3 { margin-top: 1rem; font-size: .94rem; }
+main > p { max-width: 57ch; }
+.branch { color: #2a436c; }
+code, pre, textarea { font-family: ui-monospace, Consolas, monospace; }
+h3 code { margin-left: .35rem; color: #455671; font-weight: 400; }
+
+.workspace {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.panel {
+  min-width: 0;
+  border: 1px solid #ccd6e7;
+  border-radius: .8rem;
+  background: #fff;
+  padding: clamp(.9rem, 2vw, 1.3rem);
+}
+
+label { display: block; margin: .8rem 0 .35rem; font-weight: 650; }
+
+textarea, input {
+  width: 100%;
+  margin-bottom: .7rem;
+  border: 1px solid #6b7a94;
+  border-radius: .45rem;
+  padding: .65rem;
+  font-size: 1rem;
+}
+
+textarea { display: block; resize: vertical; }
+
+pre {
+  min-height: 3rem;
+  max-height: 13rem;
+  overflow: auto;
+  margin: .4rem 0 0;
+  border-radius: .4rem;
+  background: #f2f5fa;
+  padding: .65rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+}
+
+.diff-line { display: block; }
+.added { background: #dff5ea; color: #174e36; }
+.removed { background: #fbe5e5; color: #742525; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+button {
+  background: #174d9f;
+  color: #fff;
+  border: 1px solid transparent;
+  border-radius: .45rem;
+  padding: .55rem .9rem;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button.secondary { background: #edf2fb; color: #17233d; border-color: #aabbd7; }
+button:disabled { background: #e8ecf3; color: #526079; border-color: #eff2f7; cursor: default; }
+:focus-visible { outline: 3px solid #9b4f09; outline-offset: 3px; }
+.site-header :focus-visible { outline-color: #ffd28e; }
+.status { min-height: 1.55em; margin-bottom: 0; color: #2a436c; }
+#history { padding-inline-start: 1.5rem; overflow-wrap: anywhere; }
+
+@media (max-width: 42rem) {
+  main { margin-top: 1.6rem; }
+  .workspace { grid-template-columns: minmax(0, 1fr); }
+}
