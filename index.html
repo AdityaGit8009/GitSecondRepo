@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practice editing, staging and committing a file in a browser-based Git exercise.">
+  <title>Git staging practice</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <span>Git staging practice</span>
+    <a href="https://github.com/AdityaGit8009/GitSecondRepo">Repository guide</a>
+  </header>
+  <main>
+    <h1>From edit to commit</h1>
+    <p>Edit the sample README, then stage a snapshot for your next commit. This exercise simulates a local Git branch in your browser tab.</p>
+    <p class="branch"><code>practice/readme-edit</code></p>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="editor-heading">
+        <h2 id="editor-heading">Working file</h2>
+        <label for="readme">README.md</label>
+        <textarea id="readme" spellcheck="false" maxlength="10000" rows="9"></textarea>
+        <div class="actions">
+          <button id="stage" type="button" disabled>Stage file</button>
+          <button id="unstage" type="button" class="secondary" disabled>Unstage file</button>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="changes-heading">
+        <h2 id="changes-heading">Changes</h2>
+        <h3>Unstaged <code>git diff</code></h3>
+        <pre id="unstaged-diff" aria-label="Unstaged changes" tabindex="0"></pre>
+        <h3>Staged <code>git diff --cached</code></h3>
+        <pre id="staged-diff" aria-label="Staged changes" tabindex="0"></pre>
+      </section>
+      <section class="panel actions-panel" aria-labelledby="commit-heading">
+        <h2 id="commit-heading">Commit the snapshot</h2>
+        <form id="commit-form">
+          <label for="message">Commit message</label>
+          <input id="message" type="text" required autocomplete="off">
+          <button id="commit" disabled>Commit staged changes</button>
+        </form>
+        <p id="status" role="status" class="status"></p>
+      </section>
+      <section class="panel actions-panel" aria-labelledby="history-heading">
+        <h2 id="history-heading">Commit history</h2>
+        <ol id="history"></ol>
+        <button id="reset" type="button" class="secondary">Reset exercise</button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

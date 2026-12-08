@@ -1,6 +1,12 @@
 # GitSecondRepo
 
-This is my second Git repository. This README is the only tracked file.
+This is my second Git repository. Practice editing, staging, unstaging, and committing a change.
+
+## Browser exercise
+
+Open `index.html` in a browser. Edit the sample README and compare the working and staged versions. Try staging a snapshot, making another edit, and committing only the staged snapshot. Use **Reset exercise** to start again.
+
+The browser simulates Git's file, staging area, and commit states. Use the terminal steps below to practice with Git itself.
 
 ## Explore the repository
 
