@@ -29,6 +29,20 @@ Add a sentence to the end of README.md and save it. Inspect the change, stage it
 git diff -- README.md
 git add -- README.md
 git diff --cached -- README.md
+```
+
+Unstage the edit and compare both diffs again. The staged diff should be empty and the working-tree diff should still show your sentence.
+
+```sh
+git restore --staged -- README.md
+git diff --cached -- README.md
+git diff -- README.md
+```
+
+Stage the sentence again and commit it.
+
+```sh
+git add -- README.md
 git commit -m "Record a practice edit"
 ```
 
