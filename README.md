@@ -2,6 +2,8 @@
 
 This is my second Git repository. Practice editing, staging, unstaging, and committing a change.
 
+[Open the live demo on Vercel](https://adityagit-git-practice.vercel.app)
+
 ## Browser exercise
 
 Open `index.html` in a browser. Edit the sample README and compare the working and staged versions. Try staging a snapshot, making another edit, and committing only the staged snapshot. Use **Reset exercise** to start again.
